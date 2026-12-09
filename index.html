@@ -207,7 +207,8 @@
     <h1>Mon Portfolio BTS SIO</h1>
     <nav>
         <a href="#about">A propos</a>
-        <a href="#stages">Stages</a>
+        <a href="#formation">Formation</a>
+        <a href="#stages">Expériences</a>
         <a href="#projects">Projets</a>
         <a href="#synthese">Tableau de Synthese</a>
         <a href="#skills">Competences</a>
@@ -218,9 +219,33 @@
 
 <section id="about">
     <h2><i class="fas fa-user"></i> A propos de moi</h2>
-    <p>Je m'appelle Thomas SILLION, j'ai 23 ans, je suis etudiant en <strong>BTS Services Informatiques aux Organisations (SIO)</strong>, passionne par les <strong>systemes, les reseaux et la cybersecurite</strong>. Mon objectif est de developper des competences solides en administration, virtualisation et en reseau afin de devenir un professionnel polyvalent dans le domaine de l'informatique.</p>
+    <p>Je m'appelle Thomas SILLION et je suis diplômé du <strong>BTS Services Informatiques aux Organisations (SIO), option SISR</strong>. Passionné par les <strong>systèmes, les réseaux et la cybersécurité</strong>, je souhaite mettre en pratique mes compétences en administration, virtualisation, maintenance et infrastructure informatique.</p>
     <p>Curieux et rigoureux, j'aime apprendre de nouvelles technologies et relever des defis techniques a travers des projets concrets, tels que la mise en place de serveurs ou l'automatisation de taches. Mon parcours me permet d'acquerir une vision globale des systemes informatiques, allant du materiel jusqu'au developpement logiciel.</p>
     <p>Je m'interesse particulierement a la <strong>securite des systemes d'information</strong> et a l'<strong>innovation numerique</strong>. Je cherche constamment a ameliorer mes connaissances pour anticiper les besoins des entreprises et garantir la fiabilite et la performance de leurs infrastructures informatiques.</p>
+</section>
+
+<section id="formation">
+    <h2><i class="fas fa-graduation-cap"></i> Formation</h2>
+    <div class="stages-grid">
+        <div class="stage-card">
+            <div class="stage-header">
+                <h3><i class="fas fa-network-wired"></i> BTS Services Informatiques aux Organisations (SIO)</h3>
+                <span class="stage-period"><i class="fas fa-calendar-alt"></i> 2023 – 2026</span>
+                <span class="stage-role">Option SISR — Solutions d’infrastructure, systèmes et réseaux</span>
+            </div>
+            <p><strong>Lycée Le Rebours — Paris 13e</strong></p>
+            <p>Diplôme obtenu en juin 2026.</p>
+        </div>
+        <div class="stage-card">
+            <div class="stage-header">
+                <h3><i class="fas fa-graduation-cap"></i> Baccalauréat professionnel Systèmes numériques</h3>
+                <span class="stage-period"><i class="fas fa-calendar-alt"></i> 2020 – 2023</span>
+                <span class="stage-role">Option RISC — Réseaux informatiques et systèmes communicants</span>
+            </div>
+            <p><strong>Lycée Saint-Nicolas — Paris 6e</strong></p>
+            <p>Diplôme obtenu en juin 2023, mention Bien.</p>
+        </div>
+    </div>
 </section>
 
 <section id="stages">
@@ -283,6 +308,39 @@
                 <span class="stage-skill-tag" onclick="openSkillModal('Telephonie IP')">Telephonie IP</span>
                 <span class="stage-skill-tag" onclick="openSkillModal('Securite reseau')">Securite reseau</span>
             </div>
+        </div>
+    </div>
+    <div class="stage-card">
+        <div class="stage-header">
+            <h3><i class="fas fa-building"></i> Eiffage Systèmes d’Information — Neuilly-sur-Marne</h3>
+            <span class="stage-period"><i class="fas fa-calendar-alt"></i> Mai–juin 2024 et mai–juin 2025</span>
+            <span class="stage-role">Support informatique de deuxième niveau</span>
+        </div>
+        <div class="stage-missions">
+            <h4><i class="fas fa-tasks"></i> Missions réalisées</h4>
+            <div class="mission-item"><p>Gestion des droits d’accès, création et suppression de comptes utilisateurs, déménagement de matériel informatique et assistance aux utilisateurs.</p></div>
+        </div>
+    </div>
+    <div class="stage-card">
+        <div class="stage-header">
+            <h3><i class="fas fa-store"></i> BCM Informatique — Paris 14e</h3>
+            <span class="stage-period"><i class="fas fa-calendar-alt"></i> 2022–2023</span>
+            <span class="stage-role">Vente, réparation informatique et interventions sur site</span>
+        </div>
+        <div class="stage-missions">
+            <h4><i class="fas fa-tasks"></i> Activités réalisées</h4>
+            <div class="mission-item"><p>Vente et réparation d’ordinateurs, participation à des chantiers de systèmes de surveillance et de déploiement réseau en PME, ainsi que tenue de la boutique en autonomie.</p></div>
+        </div>
+    </div>
+    <div class="stage-card">
+        <div class="stage-header">
+            <h3><i class="fas fa-bolt"></i> YannELEC — Paris 15e</h3>
+            <span class="stage-period"><i class="fas fa-calendar-alt"></i> Mai–juin 2021</span>
+            <span class="stage-role">Stage de seconde professionnelle MELEC</span>
+        </div>
+        <div class="stage-missions">
+            <h4><i class="fas fa-tasks"></i> Activités réalisées</h4>
+            <div class="mission-item"><p>Installation, maintenance et réparation d’équipements électriques.</p></div>
         </div>
     </div>
 </section>
@@ -349,10 +407,11 @@
 <section id="skills">
     <h2><i class="fas fa-laptop-code"></i> Competences techniques</h2>
     <div class="skills">
-        <div class="skill"><strong><i class="fas fa-server"></i> Systemes et Virtualisation :</strong><p>Linux, Docker, VMware, Windows Server</p></div>
-        <div class="skill"><strong><i class="fas fa-shield-alt"></i> Reseaux et Securite :</strong><p>DHCP, DNS, Active Directory, PKI, Cisco Packet Tracer, VLAN, DMZ, Proxy</p></div>
-        <div class="skill"><strong><i class="fas fa-code"></i> Programmation et Automatisation :</strong><p>Python, Arduino, HTML, CSS, JavaScript, C++, PowerShell</p></div>
-        <div class="skill"><strong><i class="fas fa-file-alt"></i> Bureautique et Conception :</strong><p>Microsoft Office, LibreOffice, SolidWorks</p></div>
+        <div class="skill"><strong><i class="fas fa-server"></i> Systèmes, conteneurisation et virtualisation :</strong><p>Linux, Docker, VMware, Windows Server, Proxmox</p></div>
+        <div class="skill"><strong><i class="fas fa-shield-alt"></i> Réseaux et sécurité :</strong><p>DHCP, DNS, Active Directory, PKI, Cisco Packet Tracer, VLAN, DMZ, Proxy</p></div>
+        <div class="skill"><strong><i class="fas fa-code"></i> Programmation et automatisation :</strong><p>Python, Arduino, HTML, CSS, JavaScript, C++, PowerShell, Crontab, Django</p></div>
+        <div class="skill"><strong><i class="fas fa-database"></i> Bases de données :</strong><p>MySQL, MariaDB et MongoDB</p></div>
+        <div class="skill"><strong><i class="fas fa-file-alt"></i> Bureautique et conception :</strong><p>Microsoft Office, LibreOffice, SolidWorks</p></div>
     </div>
 </section>
 
@@ -483,11 +542,30 @@
     </div>
 </section>
 
+<section id="engagement">
+    <h2><i class="fas fa-award"></i> Engagement et certifications</h2>
+    <div class="skills">
+        <div class="skill">
+            <strong><i class="fas fa-hands-helping"></i> Encadrement scout</strong>
+            <p>Depuis septembre 2024 : chef scout à Paris 13e, encadrement de jeunes de 12 à 14 ans. Session de formation générale au BAFA suivie en avril 2025.</p>
+        </div>
+        <div class="skill">
+            <strong><i class="fas fa-first-aid"></i> Secourisme</strong>
+            <p>Certificat de Compétences de Citoyen Sauveteur (PSC), juin 2025.</p>
+            <p>Certificat de Sauveteur Secouriste du Travail (SST), mai 2023.</p>
+        </div>
+        <div class="skill">
+            <strong><i class="fas fa-heart"></i> Centres d’intérêt</strong>
+            <p>Ski, voile, cinéma, vidéos automobiles et moto, gendarmerie, batterie et guitare.</p>
+        </div>
+    </div>
+</section>
+
 <section id="contact">
     <h2><i class="fas fa-envelope"></i> Contact</h2>
     <p>Vous pouvez me contacter par email ou via LinkedIn pour echanger sur mes projets et experiences.</p>
     <div class="contact-buttons">
-        <a class="contact-btn" href="mailto:thomas.sillion@gmail.com"><i class="fas fa-paper-plane"></i> Envoyer un email</a>
+        <a class="contact-btn" href="mailto:Thomas.Sillion@outlook.fr"><i class="fas fa-paper-plane"></i> Envoyer un email</a>
         <a class="contact-btn linkedin-btn" href="https://www.linkedin.com/in/thomas-sillion-51b304273/" target="_blank"><i class="fab fa-linkedin-in"></i> Mon LinkedIn</a>
     </div>
 </section>
